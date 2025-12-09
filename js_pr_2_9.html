@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>JS_PR_2 -- 9</title>
+
+    <script>
+        function calculateCircle() {
+            let r = parseFloat(document.forms["circleForm"].elements["radius"].value);
+
+            let area = Math.PI * r * r;
+            let circumference = 2 * Math.PI * r;
+
+            document.getElementById("result").innerHTML =
+                "area: " + area.toFixed(2) + "<br>" +
+                "length: " + circumference.toFixed(2);
+        }
+    </script>
+</head>
+
+<body>
+    <h2>area and length of circle</h2>
+
+    <form name="circleForm">
+        <label>r: </label>
+        <input type="number" name="radius" step="any">
+        <input type="button" value="calculate" onclick="calculateCircle()">
+    </form>
+
+    <p id="result"></p>
+</body>
+</html>

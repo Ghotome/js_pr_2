@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <title>JS_PR_2 -- 3</title>
+
+    <script>
+        function hideText() {
+            document.getElementById("demo").style.display = "none";
+        }
+
+        function showText() {
+            document.getElementById("demo").style.display = "block";
+        }
+
+        function increaseFont() {
+            document.getElementById("demo").style.fontSize = "35px";
+        }
+
+        function resetFont() {
+            document.getElementById("demo").style.fontSize = "16px";
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Зміна стилю тексту</h2>
+
+    <p id="demo">TEST TEXT</p>
+
+    <button onclick="hideText()">Приховати</button>
+    <button onclick="showText()">Показати</button>
+    <button onclick="increaseFont()">Збільшити шрифт</button>
+    <button onclick="resetFont()">Повернути розмір</button>
+</body>
+</html>

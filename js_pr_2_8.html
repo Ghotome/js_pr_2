@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>JS_PR_2 -- 8</title>
+
+    <script>
+        function textOn() {
+            document.getElementById("pText").innerHTML = "not pointer";
+        }
+
+        function textOut() {
+            document.getElementById("pText").innerHTML = "pointer";
+        }
+    </script>
+</head>
+
+<body>
+
+    <p id="pText" 
+       onmouseover="textOn()" 
+       onmouseout="textOut()"
+       style="font-size: 22px; cursor: pointer;">
+        pointer
+    </p>
+
+</body>
+</html>
